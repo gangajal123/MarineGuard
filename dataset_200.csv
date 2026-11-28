@@ -1,0 +1,11 @@
+Debris ID,Location,Type,Confidence,Hazard,Date,Image
+MG-10007,Kochi Harbor,net,19.5,CRITICAL,2026-11-28,rot_sonar_net.jpg
+MG-10010,Andaman Coast,glove,18.6,CRITICAL,2026-11-28,flip_sonar_tyre.jpg
+MG-10001,Agatti Island,glove,15.4,CRITICAL,2026-11-28,sonar_container.jpg
+MG-10002,Agatti Island,glove,13.4,HIGH,2026-11-28,flip_sonar_container.jpg
+MG-10011,Andaman Coast,net,13.1,HIGH,2026-11-28,rot_sonar_tyre.jpg
+MG-10006,Maldives Trench,glove,13.0,HIGH,2026-11-28,flip_sonar_net.jpg
+MG-10003,Chennai Port,net,11.4,MEDIUM,2026-11-28,rot_sonar_container.jpg
+MG-10009,Maldives Trench,glove,7.1,MEDIUM,2026-11-28,sonar_tyre.jpg
+MG-10003,Kochi Harbor,electronics,6.5,MEDIUM,2026-11-28,rot_sonar_container.jpg
+MG-10007,Maldives Trench,misc,5.4,MEDIUM,2026-11-28,rot_sonar_net.jpg
